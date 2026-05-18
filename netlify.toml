@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p dist && cp src/*.html src/*.css src/*.js dist/"
+  publish = "dist"
